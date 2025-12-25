@@ -1,2 +1,2 @@
 # HOOKS_TEMPLATE
-hooks templates for GIT tutorials
+Formation : hooks templates for GIT tutorials
